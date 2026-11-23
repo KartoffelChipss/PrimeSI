@@ -1,5 +1,7 @@
 # PrimeSI
 
+[![Maven](https://maven.strassburger.org/api/badge/org.strassburger/primesi)](https://maven.strassburger.org/browse/releases/org/strassburger/primesi)
+
 PrimeSI is a lightweight library that simplifies the use of icons from [Simple Icons](https://simpleicons.org/) in PrimeFaces applications. It provides ready-to-use CSS classes for each icon and packages all required assets in a JAR that can be easily added to your project.
 
 > **Disclaimer**: PrimeSI is an independent project and is not affiliated with, endorsed by, or sponsored by PrimeFaces or PrimeTek.
